@@ -1,0 +1,17 @@
+
+The GPT-2 model is a language model trained by NVIDIA researchers. 
+It demonstrates that pretraining a transformer language model on a variety of 
+natural text data sources results in a model that can be fine-tuned with great 
+success on many downstream tasks. 
+
+The model architecture uses transformer blocks with multi-head self-attention,
+feed-forward networks, and layer normalization. Training involves optimizing 
+the model to predict the next token in a sequence, which enables it to generate
+coherent and diverse text.
+
+GPT-2 comes in various sizes, from small to large, with different numbers of
+parameters. Even the smallest version can perform basic language tasks like
+completion, summarization, and question answering when prompted appropriately.
+
+The key to GPT-2's success is scale - larger models trained on more data tend
+ to perform better across a wide range of natural language processing tasks.

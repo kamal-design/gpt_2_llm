@@ -1,0 +1,11 @@
+# Model weights & checkpoints
+checkpoints/
+*.h5
+*.weights.h5
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
